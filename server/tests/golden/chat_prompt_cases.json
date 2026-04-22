@@ -1,0 +1,87 @@
+{
+  "default_system_prompt": {
+    "research_mode": false,
+    "expected_sha256": "abe1426fd43bd7197f83c859f2b57559a3787692bd8c4790bb09cbe88e8b78fe",
+    "must_contain": [
+      "Lean Startup",
+      "MANDATORY RESPONSE FORMAT",
+      "The MVP Approach (Plain English)"
+    ]
+  },
+  "research_system_prompt": {
+    "research_mode": true,
+    "expected_sha256": "a98de088b75816f3db6ac9f26bf6a955563b26f28215d49ce4808444eafbc89e",
+    "must_contain": [
+      "RESEARCH MODE ACTIVATED - SCIENTIFIC REFERENCE DATA:",
+      "Crop-Specific VOC Signature Patterns",
+      "prioritize the scientific knowledge above"
+    ]
+  },
+  "single_scan_context": {
+    "app_url": "http://localhost:3000",
+    "scans": [
+      {
+        "id": 7,
+        "timestamp": "2026-04-05T09:30:00+00:00",
+        "mq2": 18.5,
+        "mq3": 77.2,
+        "mq135": 121.4,
+        "temperature": 29.4,
+        "humidity": 84.2,
+        "pressure": 1007.2,
+        "diagnosis": "Fermentation Rot Detected",
+        "label": "fermentation_rot",
+        "location_name": "Sepang Field 1",
+        "crop_label": "Mango",
+        "reading_context": "post-harvest QA",
+        "harvest_status": "harvested",
+        "confidence_json": "{\"healthy\": 0.05, \"fungal_blight\": 0.15, \"fermentation_rot\": 0.8}",
+        "image_file": "mango/scan-7.jpg"
+      }
+    ],
+    "expected_sha256": "c16d6c273de3e1597e031ab0912da88c4cf4a16bcee7ac2f3293e07ec60868d4",
+    "must_contain": [
+      "Scan ID: 7",
+      "MQ2: 18.5 · MQ3: 77.2 · MQ135: 121.4",
+      "IGNORE its visual content completely"
+    ]
+  },
+  "bulk_scan_context": {
+    "app_url": "http://localhost:3000",
+    "scans": [
+      {
+        "id": 7,
+        "timestamp": "2026-04-05T09:30:00+00:00",
+        "mq2": 18.5,
+        "mq3": 77.2,
+        "mq135": 121.4,
+        "diagnosis": "Fermentation Rot Detected",
+        "location_name": "Sepang Field 1"
+      },
+      {
+        "id": 8,
+        "timestamp": "2026-04-05T10:15:00+00:00",
+        "mq2": 22.0,
+        "mq3": 80.0,
+        "mq135": 130.0,
+        "diagnosis": "Fermentation Rot Detected",
+        "location_name": "Sepang Field 1"
+      },
+      {
+        "id": 9,
+        "timestamp": "2026-04-05T11:00:00+00:00",
+        "mq2": 14.0,
+        "mq3": 24.0,
+        "mq135": 40.0,
+        "diagnosis": "Healthy",
+        "location_name": "Klang Lab"
+      }
+    ],
+    "expected_sha256": "251752713bf2bb2f7475df8c8e9e77bf835d8d3abd867c4bd27f44cffd63c4af",
+    "must_contain": [
+      "BULK SCAN ANALYSIS (3 scans)",
+      "MQ-3/MQ-2 (ethanol/combustible): 3.32",
+      "Fermentation Rot Detected: 2 (66.7%)"
+    ]
+  }
+}

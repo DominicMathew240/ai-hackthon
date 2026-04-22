@@ -1,0 +1,8 @@
+{
+  "name": "Sense By TUAI - Field Scanner",
+  "description": "Smartphone interface for the Sense By TUAI agricultural wand, fusing visual, thermal, and olfactory data for plant disease detection.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

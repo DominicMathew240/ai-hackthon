@@ -1,0 +1,46 @@
+{
+  "vision_detection": {
+    "image_context": "Ignore the e-nose hardware and focus on the mango fruit in the center.",
+    "expected_sha256": "2868f3021b350b494527f5bbc080f7356e6aa36ba73f3b6bedcc9cec2b880464",
+    "must_contain": [
+      "NO_CROP_DETECTED",
+      "Ignore the e-nose hardware and focus on the mango fruit in the center.",
+      "DO NOT identify electronic devices, sensors, wires, or circuit boards as the subject."
+    ]
+  },
+  "vision_description": {
+    "crop_label": "Mango",
+    "image_context": "Ignore the wires and focus on the bruise near the stem.",
+    "selection_box": {
+      "x": 12.5,
+      "y": 20.0,
+      "width": 45.0,
+      "height": 50.0,
+      "source": "box"
+    },
+    "reference_image_count": 0,
+    "detection_failed": false,
+    "expected_sha256": "42ad43d3831fa71be60f08e897472bfa1cb7a9735f98a0b5c3e0f637ecd331e0",
+    "must_contain": [
+      "Analyze this image of Mango.",
+      "bruise near the stem",
+      "x=12.5%, y=20.0%, width=45.0%, height=50.0%"
+    ]
+  },
+  "fusion_prompt": {
+    "mq2": 18.5,
+    "mq3": 77.2,
+    "mq135": 121.4,
+    "temperature": 29.4,
+    "humidity": 84.2,
+    "crop_label": "Mango",
+    "harvest_status": "harvested",
+    "visual_analysis": "The mango shows localized bruising near the stem with no visible mold.",
+    "expected_sha256": "37d9d9c05d9834e7b4143bfd5b0b3f1f61e6c8c88f4a035f9227aff3dc104556",
+    "must_contain": [
+      "MQ-3 (Alcohols/Ethanol): 77.2 ppm",
+      "Harvest Status: harvested",
+      "localized bruising near the stem"
+    ]
+  }
+}
